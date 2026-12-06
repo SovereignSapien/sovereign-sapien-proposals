@@ -82,6 +82,8 @@ These acts collectively contribute to a scenario where executive authority in mi
 
 Watch Eisenhower’s full speech on the Military-Industrial Complex here:
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/OyBNmecVtdU" title="Eisenhower's Farewell Address" loading="lazy" allowfullscreen></iframe></div>
+
 - **Smedley Butler’s Critique:**  
   General Smedley D. Butler, a highly decorated Marine, provided one of the earliest and most vocal criticisms of military interventionism and corporate influence:
   - Corporate Gain: In his book “War is a Racket,” Butler argued that wars are often engineered for the benefit of a few corporations, turning the military into a tool for economic imperialism rather than national defense<sup>[5](#footnote5)</sup>.
@@ -90,18 +92,20 @@ Watch Eisenhower’s full speech on the Military-Industrial Complex here:
 
 Listen to War is a Racket here:
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nKiUl-O6OW8" title="War is a Racket" loading="lazy" allowfullscreen></iframe></div>
+
 - **Visualing the Human Cost of War:**  
   To grasp the enormity of human loss due to war, Neil Halloran’s visualization “[The Fallen of World War II](http://www.fallen.io/)” provides an unmatched perspective. It not only quantifies the casualties in both military and civilian lives but also personalizes the statistics in a way that words alone cannot:  
   Watch “The Fallen of World War II” here:
 
-%YT:DwKPFT-RioU%
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/DwKPFT-RioU" title="The Fallen of World War II" loading="lazy" allowfullscreen></iframe></div>
 
 - **Understanding Nuclear Threats:**  
   Ben Cohen’s “Ben’s BBs” brings the discussion of nuclear proliferation and capability into sharp focus, using a simple yet profound method to demonstrate the scale of the U.S. nuclear arsenal in comparison to historical use:
 
 Watch “Ben’s BBs” here:
 
-%YT:lJs5isukWh8%
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/lJs5isukWh8" title="Ben's BBs" loading="lazy" allowfullscreen></iframe></div>
 
 - Global Context: It’s important to note that while “Ben’s BBs” focuses on the U.S., the global nuclear threat is compounded by arsenals in Russia, China, France, the UK, India, Pakistan, Israel, and North Korea. The total nuclear stockpile worldwide remains a significant concern, far exceeding what’s shown in the video.
 - World Court Opinion: In light of the threat of the use of force concerning nuclear weapons, the International Court of Justice (World Court) issued an advisory opinion, with a unanimous ruling including the participation of a U.S. judge, that there exists an obligation to pursue in good faith and bring to a conclusion negotiations leading to nuclear disarmament. Despite this, South Africa remains the only country to have fully dismantled its nuclear arsenal, illustrating a critical failure in global leadership and compliance with international law. This underscores the urgent need for the United States to lead by example in disarmament efforts, advocating for a world where such weapons no longer pose a threat.

@@ -73,7 +73,7 @@ Traditionally, corporations can be held criminally liable under the doctrine of 
 - **Enhanced Penalties**: For corporations found guilty of violating laws, especially when these violations infringe on public rights or safety, penalties could include not just fines but also loss of certain corporate privileges or rights, including asset forfeiture, and the dissolving of the corporate conglomerate similar to the way the state dissolved charters when they were made for the common good.
 - **Addressing Corporate Psychopathy**: Inspired by discussions in “The Corporation,” this proposal suggests that the legal framework should evolve to counteract the inherent profit-driven psychopathy of corporations. By mandating a broader responsibility framework, corporations would be compelled to balance profit motives with ethical considerations and public welfare<sup>[6](#footnote6)</sup>.
 
-%YT:dpjypnxnS4U%
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/dpjypnxnS4U" title="The Corporation" loading="lazy" allowfullscreen></iframe></div>
 
 ### **Collusion with Government**
 
