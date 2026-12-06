@@ -1,0 +1,25 @@
+{
+  "domains": [
+    {
+      "name": "Liberty",
+      "blurb": "Rights, governance, and the boundary between public power and private interest."
+    },
+    {
+      "name": "Peace",
+      "blurb": "War, profit, and the conscience of the taxpayer."
+    },
+    {
+      "name": "Health",
+      "blurb": "Consent, accountability, and the medical and insurance systems."
+    },
+    {
+      "name": "Food",
+      "blurb": "What we eat, how it is grown, and who controls the soil and water."
+    },
+    {
+      "name": "Economy",
+      "blurb": "Shelter, property, and the cost of a stable life."
+    }
+  ],
+  "pending": []
+}

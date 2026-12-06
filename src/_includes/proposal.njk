@@ -1,0 +1,38 @@
+---
+layout: base.njk
+---
+<article class="proposal">
+  <header class="proposal-head">
+    <p class="domain">{{ cat }}{% if parent == "pata" %}, part of <a href="/pata/">PATA</a>{% endif %}{% if parentUrl %}, a contribution to <a href="{{ parentUrl }}">{{ parentLabel }}</a>{% endif %}</p>
+    <h1>{{ title }}</h1>
+    {% if byline %}<p class="dates">{{ byline }}</p>{% else %}<p class="dates">
+      {% if posted %}First posted {{ posted | longDate }}.{% endif %}
+      {% if modified and modified != posted %} Last revised {{ modified | longDate }}.{% endif %}
+    </p>{% endif %}
+  </header>
+
+  {% if parent == "pata" or page.url == "/pata/" %}
+  <details class="series" {% if page.url == "/pata/" %}open{% endif %}>
+    <summary>The PATA series</summary>
+    <ol>
+      <li><a href="/pata/" {% if page.url == "/pata/" %}aria-current="page"{% endif %}>Overview</a></li>
+      {% for p in collections.pata %}<li{% if p.data.order > 20 %} class="appendix"{% endif %}><a href="{{ p.url }}" {% if p.url == page.url %}aria-current="page"{% endif %}>{{ p.data.short or p.data.title }}</a></li>{% endfor %}
+    </ol>
+  </details>
+  {% endif %}
+
+  <div class="prose">
+{{ content | safe }}
+  </div>
+
+  {% if note %}<aside class="archive-note">{{ note | safe }}</aside>{% endif %}
+
+  {% if parent == "pata" %}
+  {% set prev = collections.pata | getPreviousCollectionItem(page) %}
+  {% set next = collections.pata | getNextCollectionItem(page) %}
+  <nav class="pager" aria-label="PATA series">
+    {% if prev %}<a href="{{ prev.url }}" rel="prev"><span>Previous</span>{{ prev.data.short or prev.data.title }}</a>{% else %}<a href="/pata/" rel="prev"><span>Previous</span>PATA overview</a>{% endif %}
+    {% if next %}<a href="{{ next.url }}" rel="next"><span>Next</span>{{ next.data.short or next.data.title }}</a>{% endif %}
+  </nav>
+  {% endif %}
+</article>

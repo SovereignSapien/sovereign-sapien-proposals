@@ -1,0 +1,29 @@
+---
+layout: base.njk
+---
+<section class="hero">
+  <h1>Policy written in the open, for the people it affects.</h1>
+  <p class="lede">Proposals by Nicole C. Scott on liberty, peace, health, food, and housing. Each one names a problem, traces how it took root, and sets out remedies that can be debated, improved, and carried forward.</p>
+  <p class="lede-sub">These were first drafted on the Policies for the People forum. When that site came down, they were restored here so the work stays public. <a href="/about/">Read why, and how you can help build what comes next.</a></p>
+</section>
+
+<section class="register" aria-label="Proposals by domain">
+{% for d in registry.domains %}
+  <div class="domain-group">
+    <div class="domain-label">
+      <h2 id="{{ d.name | slugify }}">{{ d.name }}</h2>
+      <p>{{ d.blurb }}</p>
+    </div>
+    <ul>
+    {% for p in collections.proposals %}{% if p.data.cat == d.name %}
+      <li>
+        <a href="{{ p.url }}">{{ p.data.title }}</a>
+        <p class="when">First posted {{ p.data.posted | monthYear }}</p>
+        {% if p.data.summary %}<p>{{ p.data.summary }}</p>{% endif %}
+        {% if p.data.parts %}<p class="parts">{{ p.data.parts }}</p>{% endif %}
+      </li>
+    {% endif %}{% endfor %}
+    </ul>
+  </div>
+{% endfor %}
+</section>

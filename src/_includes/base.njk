@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} | {% endif %}{{ site.pen }} {{ site.title }}</title>
+<meta name="description" content="{{ summary or 'Policy proposals by Nicole C. Scott (Sovereign Sapien), written in the open and restored from the Policies for the People forum.' }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="brand" href="/">{{ site.pen }} <span>Policy Proposals</span></a>
+  <nav aria-label="Site">
+    <a href="/">Proposals</a>
+    <a href="/about/">About this archive</a>
+    <a href="{{ site.substack }}">Substack</a>
+  </nav>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="colophon">
+  <p>Written by {{ site.author }} ({{ site.pen }}). These proposals are living documents, offered for engagement, critique, and collaboration.</p>
+  <p>Originally drafted on the Policies for the People forum (2024 to 2026). Restored from the Internet Archive and the author's drafts.</p>
+</footer>
+</body>
+</html>
