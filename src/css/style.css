@@ -1,12 +1,10 @@
 :root{
-  --paper:#F2F4EF; --panel:#E5EAE3; --ink:#1B2A2E; --muted:#56655F;
-  --accent:#2D5A43; --rule:#C9D2C9; --mark:#8C6A1C;
+  /* Sovereign Sapien palette, matched to the Substack theme */
+  --paper:#111828; --panel:#1F2734; --ink:#E6E7EB; --muted:#A0A3AA;
+  --brand:#0C9488; --accent:#2BC4B4; --rule:#2C3546; --mark:#38BDF8;
   --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root{--paper:#141D1A;--panel:#1B2622;--ink:#E3E8E2;--muted:#9AA8A1;--accent:#93C3A6;--rule:#2E3B36;--mark:#D2B05E;color-scheme:dark}
+  color-scheme:dark;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -33,7 +31,7 @@ main{padding:0 clamp(1.25rem,5vw,4rem)}
 .lede{font-size:clamp(1.15rem,1.8vw,1.35rem);max-width:38em;margin:0 0 1rem}
 .lede-sub{color:var(--muted);max-width:38em;margin:0}
 
-.register{border-top:2px solid var(--ink);margin-bottom:4rem}
+.register{border-top:3px solid var(--brand);margin-bottom:4rem}
 .domain-group{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:1rem 3rem;padding:2rem 0;border-bottom:1px solid var(--rule)}
 .domain-label h2{font-family:var(--sans);font-weight:800;font-size:1.5rem;letter-spacing:-.02em;margin:0 0 .4rem}
 .domain-label p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.5}
@@ -71,7 +69,7 @@ main{padding:0 clamp(1.25rem,5vw,4rem)}
 .prose li{margin:.3rem 0}
 .prose li > p{margin:.3rem 0}
 .prose ul ul,.prose ol ul,.prose ul ol{margin:.3rem 0 .5rem}
-.prose blockquote{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1.25rem;color:var(--ink);font-style:italic}
+.prose blockquote{border-left:3px solid var(--brand);padding:.2rem 0 .2rem 1.25rem;color:var(--ink);font-style:italic}
 .prose blockquote em{font-style:normal}
 .prose hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0}
 .prose sup{line-height:0;font-family:var(--sans);font-size:.7em;font-weight:600}
@@ -91,7 +89,7 @@ main{padding:0 clamp(1.25rem,5vw,4rem)}
 .video{position:relative;aspect-ratio:16/9;margin:1.5rem 0;background:var(--panel)}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
-.archive-note{margin:3rem 0 0;padding:1rem 1.25rem;border-left:3px solid var(--mark);background:var(--panel);font-size:.95rem;color:var(--muted)}
+.archive-note{margin:3rem 0 0;padding:1rem 1.25rem;border-left:3px solid var(--brand);background:var(--panel);font-size:.95rem;color:var(--muted)}
 .archive-note a{color:var(--accent)}
 
 .pager{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-family:var(--sans)}
