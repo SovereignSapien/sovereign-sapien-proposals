@@ -30,8 +30,13 @@ This policy proposal is about securing the American Dream and provides a framewo
 
 #### **In Light of These Observations**
 
-- End Income, Property and other forms of Direct Taxation through Repeal of Amendment 16 (proposal by Fred Walker)
-- How To Ensure Veterans Aren’t Homeless (comment by forum member Parker247)
+- [Reconsider “Housing First” Policies in addressing America’s Homeless Problem](https://web.archive.org/web/2025/https://forum.policiesforpeople.com/t/reconsider-housing-first-policies-in-addressing-americas-homeless-problem/9128)
+- [Let’s Build More Homes](https://web.archive.org/web/2025/https://forum.policiesforpeople.com/t/let-s-build-more-homes/17522)
+- [End Income, Property and other forms of Direct Taxation through Repeal of Amendment 16](https://web.archive.org/web/2025/https://forum.policiesforpeople.com/t/end-income-property-and-other-forms-of-direct-taxation-through-repeal-of-amendment-16/20725) (proposal by Fred Walker)
+- [How To Ensure Veterans Aren’t Homeless](https://web.archive.org/web/20250609082006/https://forum.policiesforpeople.com/t/resolving-the-housing-crisis-strengthening-america-through-housing-with-solutions-for-crisis-and-recovery/21510) (comment #10 by forum member Parker247)
+- [Ban Corporate Ownership of Single Family Homes](https://web.archive.org/web/2025/https://forum.policiesforpeople.com/t/ban-corporate-ownership-of-single-family-homes/19346)
+
+Links to other members' posts open their archived copies in the Internet Archive's Wayback Machine.
 
 The escalating housing crisis in America demands a systemic overhaul to ensure that housing is recognized and treated as an essential requirement for the pursuit of life, liberty, and happiness. This proposal outlines actionable steps to address affordability, homelessness, exploitative market practices, and the housing needs of those displaced by natural disasters like fires, floods, hurricanes, and earthquakes, as well as the plight of hard-working Americans denied home buyer loans. It also challenges the unjust systems in place by the government for property seizure due to unpaid taxes, which many argue violates our Bill of Rights. All these actions are aimed at honoring the principles of our constitutional republic. It is particularly poignant when we see our veterans, those who have served and defended our country, families uprooted by natural disasters, and those denied the right to homeownership, struggling with housing issues; this is a terrible injustice that must be rectified.
 
@@ -39,8 +44,8 @@ The escalating housing crisis in America demands a systemic overhaul to ensure t
 
 ##### 1. **Affirm Housing as a Fundamental Liberty**
 
-- **Legislation:** Propose amendments or new laws explicitly recognizing housing as an extension of the right to life, liberty, and the pursuit of happiness. This does not imply government-provided housing but rather ensures access through market reforms and support structures, aligning with [Article 25.1 of the Universal Declaration of Human Rights]<sup>[1](#footnote1)</sup> and [Article 5(e)(iii) of ICERD]<sup>[2](#footnote2)</sup>. This policy supports the dignity of all Americans, including veterans, disaster victims, and those denied home loans, and mitigates the problems inherent in not addressing the mentally ill, and those with addiction problems who plague city streets. The framework to address these issues must be in line with our founding values as Americans and a healthy constitutional republic that seeks for the common welfare of the populace.
-- **Enforcement:** Establish a minimal federal housing authority with oversight powers to ensure compliance with housing rights across states, modeled after the U.S. Housing Authority established by the [U.S. Housing Act of 1937]<sup>[3](#footnote3)</sup>, but with a focus on local control and self-governance.
+- **Legislation:** Propose amendments or new laws explicitly recognizing housing as an extension of the right to life, liberty, and the pursuit of happiness. This does not imply government-provided housing but rather ensures access through market reforms and support structures, aligning with Article 25.1 of the Universal Declaration of Human Rights<sup>[1](#footnote1)</sup> and Article 5(e)(iii) of ICERD<sup>[2](#footnote2)</sup>. This policy supports the dignity of all Americans, including veterans, disaster victims, and those denied home loans, and mitigates the problems inherent in not addressing the mentally ill, and those with addiction problems who plague city streets. The framework to address these issues must be in line with our founding values as Americans and a healthy constitutional republic that seeks for the common welfare of the populace.
+- **Enforcement:** Establish a minimal federal housing authority with oversight powers to ensure compliance with housing rights across states, modeled after the U.S. Housing Authority established by the U.S. Housing Act of 1937<sup>[3](#footnote3)</sup>, but with a focus on local control and self-governance.
 
 ##### 2. **Promote Economic Freedom through Affordability**
 
