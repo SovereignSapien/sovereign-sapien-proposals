@@ -104,3 +104,5 @@ main{padding:0 clamp(1.25rem,5vw,4rem)}
 @media print{.masthead nav,.series,.pager,.skip{display:none}body{background:#fff;color:#000}}
 .prose figure.narrow img{max-width:min(100%,26rem)}
 .register .when{font-family:var(--sans);font-size:.85rem;color:var(--muted);margin:.3rem 0 0}
+.invite{margin:3rem 0 0;padding:1.1rem 1.25rem;border:1px solid var(--rule);border-radius:6px;font-family:var(--sans);font-size:.95rem;color:var(--muted)}
+.invite p{margin:0}

@@ -27,6 +27,11 @@ layout: base.njk
 
   {% if note %}<aside class="archive-note">{{ note | safe }}</aside>{% endif %}
 
+
+  <aside class="invite">
+    <p>This proposal is a living draft. If you spot a missing source, a broken link, or a way to strengthen it, you're invited to <a href="https://github.com/SovereignSapien/sovereign-sapien-proposals/edit/main/{{ page.inputPath | replace('./', '') }}">suggest an edit on GitHub</a> or share your thoughts in the comments on <a href="{{ site.substack }}">Sovereign Sapien</a>.</p>
+  </aside>
+
   {% if parent == "pata" %}
   {% set prev = collections.pata | getPreviousCollectionItem(page) %}
   {% set next = collections.pata | getNextCollectionItem(page) %}
